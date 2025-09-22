@@ -51,7 +51,7 @@ config = Config()
 # ========= Bot Setup =========
 API_ID = 26400657
 API_HASH = "c20ddfa6c36b3fb15cabc735c180f738"
-BOT_TOKEN = "8446238548:AAHlu39ZHCsLH1zuwaQzCzXAXQPLSCwEQ4s"
+BOT_TOKEN = "8040442273:AAFy_cFsmyDYLafujfaad46P2vZO-P-2OlI"
 MODEL_NAME = "gemini-1.5-flash"
 
 app = Client("mcq_quiz_bot", api_id=API_ID, api_hash=API_HASH, bot_token=BOT_TOKEN)
